@@ -30,7 +30,7 @@ namespace VerificadorDeClima
             {
                 double temperatura = double.Parse(txbTemperatura.Text);
 
-                if(temperatura <= 15)
+                if(temperatura < 15)
                 {
                     pibTemperatura.Image = Properties.Resources.frio;
                 }
